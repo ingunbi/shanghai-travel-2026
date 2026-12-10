@@ -22,6 +22,7 @@ GitHub Pages로 공개하며 중국 본토의 접속 상태는 통신사·지역
 두 사람의 상하이 5박 6일 여행 기록입니다. 전망대와 야경, 예원의 한푸, 골목 산책과 식사를 날짜별 사진 이야기로 남깁니다. 이 GitHub 저장소가 기록과 화면의 편집 원본이며, GitHub Pages로 바로 게시합니다.
 
 - 홈페이지: https://ingunbi.github.io/shanghai-travel-2026/ (중국 본토 접속은 통신사·지역에 따라 불안정할 수 있음)
+- 이전 ChatGPT Site(`shanghai-tech-2026`)는 2026-12-10 공개 해제, 소유자 전용
 - 저장소·로컬 폴더: `shanghai-travel-2026` · 화면 이름: **상하이 2026**
 - `main`의 `dist/`를 수정하면 GitHub Actions의 **Publish Shanghai site**가 검사 후 자동 반영합니다.
 - Claude Code와 Codex 모두 이 저장소에서 작업합니다.
